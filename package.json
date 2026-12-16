@@ -1,0 +1,8 @@
+{
+  "name": "enrollment-queue",
+  "version": "1.0.0",
+  "description": "Live enrollment queue for the College of Engineering",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

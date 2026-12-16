@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: enrollment-queue
+    runtime: node
+    plan: free
+    buildCommand: "echo no build"
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: STAFF_PIN
+        sync: false
